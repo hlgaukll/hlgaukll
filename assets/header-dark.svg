@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t">
+  <title id="t">hlgaukll. Small tools that save a few steps. A pointer leaves the screen of a PC and arrives on a phone.</title>
+  <style>
+    text { font-family: "Segoe UI Variable Display", "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif }
+    .pointer { animation: cross 7s cubic-bezier(.6,0,.3,1) infinite }
+    .lit { animation: lit 7s linear infinite }
+    .trail { stroke-dasharray: 3 11; stroke-linecap: round }
+    @keyframes cross { 0%, 14% { transform: translate(0, 0) } 44%, 66% { transform: translate(298px, 62px) } 96%, 100% { transform: translate(0, 0) } }
+    @keyframes lit { 0%, 36% { opacity: 0 } 44%, 68% { opacity: 1 } 78%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .pointer, .lit { animation: none } .pointer { transform: translate(298px, 62px) } }
+  </style>
+  <rect width="1200" height="340" rx="24" fill="#1a1530"/>
+  <text x="64" y="156" font-size="84" font-weight="650" letter-spacing="-2.5" fill="#f3f1fb">hlgaukll</text>
+  <text x="68" y="212" font-size="27" fill="#b9b1d6">Small tools that save a few steps.</text>
+  <rect x="690" y="62" width="272" height="176" rx="16" fill="#2a2350" stroke="#4a3f80" stroke-width="2"/>
+  <rect x="712" y="86" width="96" height="10" rx="5" fill="#4a3f80"/>
+  <rect x="712" y="110" width="150" height="10" rx="5" fill="#4a3f80"/>
+  <rect x="712" y="134" width="120" height="10" rx="5" fill="#4a3f80"/>
+  <rect x="794" y="238" width="64" height="24" fill="#4a3f80"/>
+  <rect x="760" y="260" width="132" height="10" rx="5" fill="#4a3f80"/>
+  <rect x="1024" y="112" width="104" height="186" rx="20" fill="#2a2350" stroke="#4a3f80" stroke-width="2"/>
+  <rect x="1025" y="113" width="102" height="184" rx="19" fill="#7a5cf0" class="lit" opacity="1"/>
+  <rect x="1060" y="126" width="32" height="6" rx="3" fill="#4a3f80"/>
+  <path class="trail" d="M790 180 C 880 170, 990 190, 1078 236" fill="none" stroke="#a08bff" stroke-width="4"/>
+  <g class="pointer"><path transform="translate(774 160) scale(2.1)" d="M0 0v19l5-4.3 3.5 7.3 4-1.9-3.4-7.1 6.9-.6z" fill="#ffffff" stroke="#2a1c6b" stroke-width="1.6" stroke-linejoin="round"/></g>
+</svg>
